@@ -2,7 +2,7 @@
 require_once 'db_connect.php';
 
 $query = "
-    SELECT t.id, t.full_name, t.email, t.phone, t.department, t.subject, t.qualification,
+    SELECT t.id, t.full_name, t.email, t.phone, t.department, t.qualification,
            COUNT(s.id) AS student_count
     FROM teachers t
     LEFT JOIN students s ON s.teacher_id = t.id
