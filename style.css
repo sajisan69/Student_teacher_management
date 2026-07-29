@@ -1,0 +1,308 @@
+/* ============================================
+   University Management Portal — Global Styles
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #222;
+}
+
+a { text-decoration: none; }
+
+/* ---------- Top Navigation ---------- */
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background: rgba(0, 0, 0, 0.25);
+    color: #fff;
+}
+
+.navbar .brand {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-links a {
+    color: #fff;
+    margin-left: 25px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+.navbar .nav-links a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Landing Page ---------- */
+.hero {
+    width: 100%;
+    padding: 60px 50px;
+    text-align: center;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.portal-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 40px 60px 80px;
+}
+
+@media (max-width: 900px) {
+    .portal-grid { grid-template-columns: 1fr; }
+}
+
+.portal-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.portal-card h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #2575fc;
+    border-bottom: 3px solid #f0f2ff;
+    padding-bottom: 12px;
+}
+
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.btn {
+    display: inline-block;
+    text-align: center;
+    padding: 16px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.btn-student { background: #2575fc; color: #fff; }
+.btn-teacher { background: #ff8a00; color: #fff; }
+.btn-outline-student { background: #eaf1ff; color: #2575fc; }
+.btn-outline-teacher { background: #fff3e0; color: #ff8a00; }
+
+/* ---------- Generic Page Wrapper (full width) ---------- */
+.page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    background: #f4f6fb;
+}
+
+.content-area {
+    width: 100%;
+    padding: 40px 60px;
+}
+
+/* ---------- Forms ---------- */
+.form-card {
+    background: #fff;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 45px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.form-card h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 26px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d7dbe8;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2575fc;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.submit-btn:hover { opacity: 0.92; }
+
+.alt-link {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #666;
+}
+
+.alt-link a { color: #2575fc; font-weight: 600; }
+
+/* ---------- Alerts ---------- */
+.alert {
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.alert-error { background: #ffe5e5; color: #c0392b; border: 1px solid #f5b7b1; }
+.alert-success { background: #e6f9ee; color: #1e8449; border: 1px solid #a9dfbf; }
+
+/* ---------- Dashboard Widgets ---------- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 950px) {
+    .dashboard-grid { grid-template-columns: 1fr; }
+}
+
+.info-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.info-card h3 {
+    color: #2575fc;
+    margin-bottom: 20px;
+    font-size: 22px;
+    border-bottom: 2px solid #eef1fa;
+    padding-bottom: 10px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.info-row span:first-child {
+    font-weight: 600;
+    color: #555;
+}
+
+.info-row span:last-child {
+    color: #222;
+}
+
+/* ---------- Tables ---------- */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 16px;
+    padding: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) { background: #f8f9ff; }
+tbody tr:hover { background: #eef2ff; }
+
+.page-title {
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 25px;
+    padding: 0 60px;
+    padding-top: 30px;
+}
+
+.page-title-dark {
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.top-banner {
+    width: 100%;
+    padding: 40px 60px;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff;
+}
+
+.top-banner h1 { font-size: 32px; margin-bottom: 6px; }
+.top-banner p { opacity: 0.9; }
